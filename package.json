@@ -1,0 +1,9 @@
+{
+  "name": "vercel-short-url",
+  "version": "1.0.0",
+  "dependencies": {
+    "nanoid": "^3.3.4",
+    "cors": "^2.8.5",
+    "valid-url": "^1.0.9"
+  }
+}
